@@ -1,5 +1,7 @@
 # Quantum Anatomy
 
+**Live demo:** https://4pfanas.github.io/quantum-anatomy/
+
 > An interactive explainer on what a quantum computer is, with two 3D isometric blueprints you can pull apart: the dilution refrigerator (Fig 1) and the qubit chip package (Fig 2).
 
 ![Quantum Anatomy hero: "What is a quantum computer?"](docs/screenshots/01-hero.png)
